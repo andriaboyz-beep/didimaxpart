@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DIDIMAX Mobile — Trading Platform</title>
+  <meta name="description" content="DIDIMAX Mobile App — Trading forex di genggaman tangan Anda." />
+  <meta name="theme-color" content="#1a6ff4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="DIDIMAX" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
+</head>
+<body style="background:#0d1117;display:flex;justify-content:center;min-height:100dvh">
+
+<div class="mobile-shell" id="app">
+
+  <!-- Status Bar -->
+  <div class="status-bar" role="status" aria-hidden="true">
+    <span class="status-time">09:41</span>
+    <div class="status-icons">
+      <span>●●●</span>
+      <span>WiFi</span>
+      <span>🔋</span>
+    </div>
+  </div>
+
+  <!-- Mobile Header -->
+  <header class="mob-header" role="banner">
+    <div class="mob-header-logo">
+      <div class="mob-logo-icon">DX</div>
+      <div class="mob-logo-text">DIDI<span>MAX</span></div>
+    </div>
+    <div class="mob-header-actions">
+      <button class="mob-icon-btn theme-toggle" aria-label="Toggle theme">🌙</button>
+      <button class="mob-icon-btn" aria-label="Notifications" style="position:relative">
+        🔔<span class="notif-dot"></span>
+      </button>
+      <div class="avatar avatar-sm" style="cursor:pointer" title="Profil" role="button" tabindex="0">MN</div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════
+       SCREEN: WORKSPACE
+  ══════════════════════════════════════ -->
+  <section class="screen ws-screen" id="screen-workspace" aria-label="Pilih Workspace" role="main">
+    <div class="fade-in">
+      <h1 class="ws-screen-title">Pilih Workspace</h1>
+      <p class="ws-screen-sub">Pilih akun yang ingin Anda gunakan</p>
+    </div>
+
+    <!-- Area Trader Card -->
+    <div class="ws-card active slide-up" data-ws="area-trader" role="button" tabindex="0" aria-label="Area Trader" style="animation-delay:0.05s">
+      <div class="ws-card-icon">📊</div>
+      <div class="ws-card-body">
+        <div class="ws-card-name">Area Trader</div>
+        <div class="ws-card-desc">Kelola trading, deposit, dan withdraw</div>
+        <div class="ws-card-badges">
+          <span class="badge badge-success">✓ Aktif</span>
+          <span class="badge badge-primary">3 Akun</span>
+        </div>
+      </div>
+      <div class="ws-card-arrow">›</div>
+    </div>
+
+    <!-- Area Mitra Card -->
+    <div class="ws-card slide-up" data-ws="area-mitra" role="button" tabindex="0" aria-label="Area Mitra" style="animation-delay:0.1s">
+      <div class="ws-card-icon">👥</div>
+      <div class="ws-card-body">
+        <div class="ws-card-name">Area Mitra</div>
+        <div class="ws-card-desc">Referral, komisi, dan bonus mitra</div>
+        <div class="ws-card-badges">
+          <span class="badge badge-primary">IB Partner</span>
+          <span class="badge badge-warning">12 Referral</span>
+        </div>
+      </div>
+      <div class="ws-card-arrow">›</div>
+    </div>
+
+    <!-- Info box -->
+    <div class="card" style="padding:16px;margin-top:8px;animation-delay:0.15s" class="slide-up">
+      <div style="font-size:12px;color:var(--text-secondary);line-height:1.6">
+        <strong style="color:var(--text-primary)">💡 Tips:</strong> Anda bisa berpindah workspace kapan saja dari menu navigasi.
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SCREEN: DASHBOARD
+  ══════════════════════════════════════ -->
+  <section class="screen mob-dash" id="screen-dashboard" aria-label="Dashboard" role="main">
+
+    <!-- Hero Balance -->
+    <div class="mob-dash-hero">
+      <div class="mob-dash-user">
+        <div class="avatar avatar-lg">MN</div>
+        <div class="mob-dash-info">
+          <div class="mob-dash-greeting">Selamat datang kembali,</div>
+          <div class="mob-dash-name">Muhammad Niftah</div>
+          <div class="mob-ws-badge">● Area Trader</div>
+        </div>
+      </div>
+
+      <div class="mob-balance-main">
+        <div class="mob-balance-label">Total Balance</div>
+        <div class="mob-balance-value">Rp 125.430.000</div>
+        <div class="mob-balance-change">
+          Equity: <span class="pos">Rp 128.250.300</span>
+        </div>
+      </div>
+
+      <div class="mob-stats-row">
+        <div class="mob-stat">
+          <div class="mob-stat-label">Margin</div>
+          <div class="mob-stat-value">14.36%</div>
+        </div>
+        <div class="mob-stat">
+          <div class="mob-stat-label">Floating P/L</div>
+          <div class="mob-stat-value" style="color:#4ade80">+2.82 Jt</div>
+        </div>
+        <div class="mob-stat">
+          <div class="mob-stat-label">Bonus</div>
+          <div class="mob-stat-value">1.25 Jt</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="mob-quick-actions" role="navigation" aria-label="Quick actions">
+      <div class="mob-action" role="button" tabindex="0" aria-label="Deposit">
+        <div class="mob-action-icon">⬇️</div>
+        <div class="mob-action-label">Deposit</div>
+      </div>
+      <div class="mob-action" role="button" tabindex="0" aria-label="Withdraw">
+        <div class="mob-action-icon">⬆️</div>
+        <div class="mob-action-label">Withdraw</div>
+      </div>
+      <div class="mob-action" role="button" tabindex="0" aria-label="Transfer">
+        <div class="mob-action-icon">↔️</div>
+        <div class="mob-action-label">Transfer</div>
+      </div>
+      <div class="mob-action" role="button" tabindex="0" aria-label="Bonus">
+        <div class="mob-action-icon">🎁</div>
+        <div class="mob-action-label">Bonus</div>
+      </div>
+    </div>
+
+    <!-- Mini Chart -->
+    <div class="mob-chart-section">
+      <div class="mob-chart-header">
+        <div>
+          <div class="mob-chart-symbol">XAUUSD</div>
+          <div style="font-size:10px;color:var(--text-muted)">Gold Spot / USD</div>
+        </div>
+        <div style="text-align:right">
+          <div class="mob-chart-price" id="mob-chart-price">2,384.45</div>
+          <div class="mob-chart-change positive" id="mob-chart-change">+0.65%</div>
+        </div>
+      </div>
+      <div class="mob-tf-row" role="group" aria-label="Timeframe">
+        <button class="tf-btn mob-tf-btn" data-tf="1m">1m</button>
+        <button class="tf-btn mob-tf-btn" data-tf="5m">5m</button>
+        <button class="tf-btn mob-tf-btn active" data-tf="15m">15m</button>
+        <button class="tf-btn mob-tf-btn" data-tf="1h">1H</button>
+        <button class="tf-btn mob-tf-btn" data-tf="4h">4H</button>
+        <button class="tf-btn mob-tf-btn" data-tf="1d">D1</button>
+      </div>
+      <div id="mob-chart-container"></div>
+    </div>
+
+    <!-- Open Positions Mini -->
+    <div class="mob-positions-section">
+      <div class="section-header" style="margin-bottom:12px">
+        <div class="section-title" style="font-size:13px"><span class="dot"></span>Open Position</div>
+        <button class="view-all">Lihat Semua »</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+
+        <div class="card" style="padding:12px;display:flex;align-items:center;gap:12px">
+          <div style="flex:1">
+            <div style="font-weight:700;font-size:13px">XAUUSD</div>
+            <div style="font-size:11px;color:var(--text-muted)">Buy · 1.00 Lot · @2,348.12</div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-weight:700;font-size:13px;color:var(--color-positive)">+Rp 689.000</div>
+            <div style="font-size:10px;color:var(--text-muted)">Running</div>
+          </div>
+        </div>
+
+        <div class="card" style="padding:12px;display:flex;align-items:center;gap:12px">
+          <div style="flex:1">
+            <div style="font-weight:700;font-size:13px">GBPUSD</div>
+            <div style="font-size:11px;color:var(--text-muted)">Buy · 2.00 Lot · @1.27980</div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-weight:700;font-size:13px;color:var(--color-negative)">-Rp 2.231.800</div>
+            <div style="font-size:10px;color:var(--text-muted)">Running</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SCREEN: MARKET WATCH
+  ══════════════════════════════════════ -->
+  <section class="screen mob-market" id="screen-market" aria-label="Market Watch" role="main">
+
+    <div class="mob-market-header">
+      <h1 class="mob-market-title">Market Watch</h1>
+      <div class="mob-market-tabs" role="tablist" aria-label="Market category">
+        <button class="tab-btn mob-mw-tab active" data-cat="forex" role="tab" aria-selected="true">Forex</button>
+        <button class="tab-btn mob-mw-tab" data-cat="gold" role="tab" aria-selected="false">Gold</button>
+        <button class="tab-btn mob-mw-tab" data-cat="oil" role="tab" aria-selected="false">Oil</button>
+        <button class="tab-btn mob-mw-tab" data-cat="indices" role="tab" aria-selected="false">Indices</button>
+        <button class="tab-btn mob-mw-tab" data-cat="crypto" role="tab" aria-selected="false">Crypto</button>
+      </div>
+    </div>
+
+    <div class="mob-market-list" id="mob-market-list" role="list" aria-label="Instrument prices"></div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SCREEN: TRANSAKSI
+  ══════════════════════════════════════ -->
+  <section class="screen mob-transaksi" id="screen-transaksi" aria-label="Transaksi" role="main">
+
+    <div class="mob-tx-header">
+      <h1 class="mob-tx-title">Transaksi</h1>
+      <div class="mob-tx-tabs" role="tablist">
+        <button class="mob-tx-tab active" data-tx="all" role="tab" aria-selected="true">Semua</button>
+        <button class="mob-tx-tab" data-tx="deposit" role="tab" aria-selected="false">Deposit</button>
+        <button class="mob-tx-tab" data-tx="withdraw" role="tab" aria-selected="false">Withdraw</button>
+        <button class="mob-tx-tab" data-tx="transfer" role="tab" aria-selected="false">Transfer</button>
+      </div>
+    </div>
+
+    <!-- Action buttons -->
+    <div style="display:flex;gap:8px;padding:12px 16px;background:var(--bg-secondary);border-bottom:1px solid var(--border-color)">
+      <button class="btn btn-primary" style="flex:1;font-size:12px" id="mob-deposit-btn">⬇ Deposit</button>
+      <button class="btn btn-outline" style="flex:1;font-size:12px" id="mob-withdraw-btn">⬆ Withdraw</button>
+      <button class="btn btn-outline" style="flex:1;font-size:12px" id="mob-transfer-btn">↔ Transfer</button>
+    </div>
+
+    <div class="mob-tx-list" id="mob-tx-list" role="list" aria-label="Transaction history"></div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SCREEN: ANALISA
+  ══════════════════════════════════════ -->
+  <section class="screen mob-analisa" id="screen-analisa" aria-label="Analisa" role="main">
+
+    <div class="mob-analisa-header">
+      <h1 class="mob-analisa-title">Berita &amp; Analisa</h1>
+      <div style="font-size:11px;color:var(--text-muted);margin-top:4px">Update terkini pasar forex</div>
+    </div>
+
+    <div id="mob-analisa-list" role="list" aria-label="News and analysis list"></div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SCREEN: AKUN
+  ══════════════════════════════════════ -->
+  <section class="screen mob-akun" id="screen-akun" aria-label="Akun" role="main">
+
+    <div class="mob-profile-hero">
+      <div class="mob-profile-avatar">MN</div>
+      <div class="mob-profile-name">Muhammad Niftah</div>
+      <span class="verified-badge">✓ Verified Trader</span>
+      <div class="mob-profile-role">Area Trader — DIDIMAX</div>
+    </div>
+
+    <!-- Account Info -->
+    <div class="mob-menu-group" role="group" aria-label="Account information">
+      <div class="mob-menu-item">
+        <div class="mob-menu-icon">📋</div>
+        <div class="mob-menu-label">Nomor Akun</div>
+        <div style="font-size:12px;font-weight:700;color:var(--text-secondary)">#DX-293847</div>
+      </div>
+      <div class="mob-menu-item">
+        <div class="mob-menu-icon">📧</div>
+        <div class="mob-menu-label">Email</div>
+        <div style="font-size:12px;color:var(--text-muted)">m.niftah@email.com</div>
+      </div>
+      <div class="mob-menu-item">
+        <div class="mob-menu-icon">🛡️</div>
+        <div class="mob-menu-label">Verifikasi KYC</div>
+        <span class="badge badge-success">✓ Terverifikasi</span>
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="mob-menu-group" role="group" aria-label="Settings">
+      <div class="mob-menu-item" role="button" tabindex="0">
+        <div class="mob-menu-icon">🔔</div>
+        <div class="mob-menu-label">Notifikasi</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+      <div class="mob-menu-item" role="button" tabindex="0">
+        <div class="mob-menu-icon">🔒</div>
+        <div class="mob-menu-label">Keamanan &amp; Kata Sandi</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+      <div class="mob-menu-item" role="button" tabindex="0">
+        <div class="mob-menu-icon">🌐</div>
+        <div class="mob-menu-label">Bahasa</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-right:4px">Indonesia</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+      <div class="mob-menu-item" role="button" tabindex="0" id="mob-theme-menu">
+        <div class="mob-menu-icon">🎨</div>
+        <div class="mob-menu-label">Tampilan</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+    </div>
+
+    <!-- Support -->
+    <div class="mob-menu-group" role="group" aria-label="Support">
+      <div class="mob-menu-item" role="button" tabindex="0">
+        <div class="mob-menu-icon">🎫</div>
+        <div class="mob-menu-label">Buat Tiket Support</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+      <div class="mob-menu-item" role="button" tabindex="0">
+        <div class="mob-menu-icon">📞</div>
+        <div class="mob-menu-label">Hubungi Kami</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+      <div class="mob-menu-item" role="button" tabindex="0">
+        <div class="mob-menu-icon">📄</div>
+        <div class="mob-menu-label">Syarat &amp; Ketentuan</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+    </div>
+
+    <!-- Logout -->
+    <div class="mob-menu-group" role="group">
+      <div class="mob-menu-item" role="button" tabindex="0" id="mob-logout-btn">
+        <div class="mob-menu-icon danger">⎋</div>
+        <div class="mob-menu-label danger">Logout</div>
+        <div class="mob-menu-arrow">›</div>
+      </div>
+    </div>
+
+    <div style="height:20px"></div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       BOTTOM NAVIGATION
+  ══════════════════════════════════════ -->
+  <nav class="bottom-nav" role="navigation" aria-label="Bottom navigation">
+    <button class="nav-tab" data-screen="screen-dashboard" id="tabnav-dashboard" aria-label="Dashboard">
+      <span class="nav-tab-icon">⊞</span>
+      <span class="nav-tab-label">Dashboard</span>
+    </button>
+    <button class="nav-tab" data-screen="screen-market" id="tabnav-market" aria-label="Market Watch">
+      <span class="nav-tab-icon">📊</span>
+      <span class="nav-tab-label">Market</span>
+    </button>
+    <button class="nav-tab" data-screen="screen-transaksi" id="tabnav-transaksi" aria-label="Transaksi">
+      <span class="nav-tab-icon">💳</span>
+      <span class="nav-tab-label">Transaksi</span>
+    </button>
+    <button class="nav-tab" data-screen="screen-analisa" id="tabnav-analisa" aria-label="Analisa">
+      <span class="nav-tab-icon">📰</span>
+      <span class="nav-tab-label">Analisa</span>
+    </button>
+    <button class="nav-tab" data-screen="screen-akun" id="tabnav-akun" aria-label="Akun">
+      <span class="nav-tab-icon">👤</span>
+      <span class="nav-tab-label">Akun</span>
+    </button>
+  </nav>
+
+</div><!-- /mobile-shell -->
+
+<script src="js/data.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/mobile.js"></script>
+
+</body>
+</html>

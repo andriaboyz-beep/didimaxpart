@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIDIMAX — Platform Trading Forex Terpercaya</title>
+  <meta name="description" content="DIDIMAX adalah platform trading forex terpercaya di Indonesia. Trading lebih mudah, spread kompetitif, withdraw cepat, support 24/5." />
+  <meta name="theme-color" content="#1a6ff4" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+<!-- Sidebar Overlay (mobile) -->
+<div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+<div class="app-shell">
+
+  <!-- ══════════════════════════════════════
+       SIDEBAR
+  ══════════════════════════════════════ -->
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Main Navigation">
+
+    <!-- Logo -->
+    <div class="sidebar-logo">
+      <div class="logo-icon">DX</div>
+      <div class="logo-text">DIDI<span>MAX</span></div>
+    </div>
+
+    <!-- Workspaces -->
+    <div class="sidebar-workspace">
+      <div class="workspace-label">Workspace</div>
+      <button class="workspace-item active" data-ws="area-trader" aria-label="Area Trader workspace">
+        <div class="ws-avatar" style="background:linear-gradient(135deg,#1a6ff4,#0d4fd4)">AT</div>
+        <div class="ws-info">
+          <div class="ws-name">Area Trader</div>
+          <div class="ws-count">3 akun aktif</div>
+        </div>
+        <span class="ws-check">✓</span>
+      </button>
+      <button class="workspace-item" data-ws="area-mitra" aria-label="Area Mitra workspace">
+        <div class="ws-avatar" style="background:linear-gradient(135deg,#6c5ce7,#4a3ab8)">AM</div>
+        <div class="ws-info">
+          <div class="ws-name">Area Mitra</div>
+          <div class="ws-count">Referral & bonus</div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sidebar-nav" aria-label="Dashboard navigation">
+
+      <div class="nav-group-label">Menu Utama</div>
+
+      <button class="nav-item active" data-page="dashboard" id="nav-dashboard" aria-current="page">
+        <span class="nav-icon">⊞</span> Dashboard
+      </button>
+      <button class="nav-item" data-page="trading" id="nav-trading">
+        <span class="nav-icon">📈</span> Trading
+        <span class="nav-badge">LIVE</span>
+      </button>
+      <button class="nav-item" data-page="market" id="nav-market">
+        <span class="nav-icon">🌐</span> Market
+      </button>
+
+      <div class="nav-group-label">Keuangan</div>
+
+      <button class="nav-item" data-page="deposit" id="nav-deposit">
+        <span class="nav-icon">⬇</span> Deposit
+      </button>
+      <button class="nav-item" data-page="withdraw" id="nav-withdraw">
+        <span class="nav-icon">⬆</span> Withdraw
+      </button>
+      <button class="nav-item" data-page="transfer" id="nav-transfer">
+        <span class="nav-icon">↔</span> Transfer Internal
+      </button>
+      <button class="nav-item" data-page="bonus" id="nav-bonus">
+        <span class="nav-icon">🎁</span> Bonus
+      </button>
+
+      <div class="nav-group-label">Edukasi & Analisa</div>
+
+      <button class="nav-item" data-page="analisa" id="nav-analisa">
+        <span class="nav-icon">📰</span> Analisa
+      </button>
+      <button class="nav-item" data-page="edukasi" id="nav-edukasi">
+        <span class="nav-icon">🎓</span> Edukasi
+      </button>
+      <button class="nav-item" data-page="kalender" id="nav-kalender">
+        <span class="nav-icon">📅</span> Kalender Ekonomi
+      </button>
+
+      <div class="nav-group-label">Lainnya</div>
+
+      <button class="nav-item" data-page="ticket" id="nav-ticket">
+        <span class="nav-icon">🎫</span> Ticket
+      </button>
+      <button class="nav-item" data-page="profil" id="nav-profil">
+        <span class="nav-icon">👤</span> Profil
+      </button>
+
+    </nav>
+
+    <!-- Logout -->
+    <div class="sidebar-footer">
+      <button class="nav-item" id="nav-logout" style="color:var(--brand-danger)">
+        <span class="nav-icon">⎋</span> Logout
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- ══════════════════════════════════════
+       MAIN CONTENT
+  ══════════════════════════════════════ -->
+  <div class="main-wrap">
+
+    <!-- Topbar -->
+    <header class="topbar" role="banner">
+      <button class="icon-btn topbar-menu-btn" id="menu-btn" aria-label="Toggle sidebar">☰</button>
+
+      <div class="search-box" role="search">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Cari instrumen, berita, dll..." aria-label="Search" id="global-search" />
+      </div>
+
+      <div class="topbar-actions">
+        <button class="icon-btn theme-toggle" id="theme-btn" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn" aria-label="Notifications" id="notif-btn" style="position:relative">
+          🔔
+          <span class="notif-dot"></span>
+        </button>
+        <button class="icon-btn" aria-label="Messages" id="msg-btn" style="position:relative">
+          ✉
+          <span class="notif-dot"></span>
+        </button>
+        <div class="user-chip" role="button" aria-label="User menu" tabindex="0" id="user-chip">
+          <div class="avatar avatar-sm">MN</div>
+          <div class="user-chip-info">
+            <div class="user-chip-name">Muhammad Niftah</div>
+            <div class="user-chip-role">Master Trader</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content" role="main" id="page-dashboard">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Dashboard</h1>
+          <div class="page-subtitle">
+            <div class="avatar avatar-sm">MN</div>
+            <div>
+              <strong>Muhammad Niftah</strong>
+              <span class="verified-badge" style="margin-left:6px">✓ Verified Trader</span>
+            </div>
+          </div>
+        </div>
+        <div class="ws-tabs">
+          <button class="ws-tab active" data-ws="area-trader" aria-label="Area Trader tab">
+            <span>📊</span> Area Trader <span class="ws-tab-x">×</span>
+          </button>
+          <button class="ws-tab" data-ws="area-mitra" aria-label="Area Mitra tab">
+            <span>👥</span> Area Mitra <span class="ws-tab-x">×</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Balance Cards -->
+      <div class="balance-grid" role="region" aria-label="Account Summary">
+
+        <div class="card balance-card">
+          <div class="balance-card-label"><span class="label-icon">💰</span> Balance</div>
+          <div class="balance-card-value">Rp 125.430.000</div>
+          <div class="balance-card-change" style="color:var(--color-positive)">+2.25% Hari Ini</div>
+        </div>
+
+        <div class="card balance-card">
+          <div class="balance-card-label"><span class="label-icon">⚖️</span> Equity</div>
+          <div class="balance-card-value" id="stat-equity">Rp 128.250.300</div>
+          <div class="balance-card-change" style="color:var(--color-positive)">+0.18% Hari Ini</div>
+          <div style="font-size:11px;color:var(--text-muted);margin-top:2px">14.36%</div>
+        </div>
+
+        <div class="card balance-card">
+          <div class="balance-card-label"><span class="label-icon">🔒</span> Margin</div>
+          <div class="balance-card-value highlight-warn">Rp 18.430.000</div>
+          <div class="balance-card-change" style="color:var(--text-muted)">14.36%</div>
+        </div>
+
+        <div class="card balance-card">
+          <div class="balance-card-label"><span class="label-icon">🆓</span> Free Margin</div>
+          <div class="balance-card-value">Rp 109.820.300</div>
+          <button class="balance-card-link" id="lihat-detail-btn" aria-label="Lihat Detail">Lihat Detail →</button>
+        </div>
+
+        <div class="card balance-card">
+          <div class="balance-card-label"><span class="label-icon">📉</span> Floating P/L</div>
+          <div class="balance-card-value highlight-pos" id="stat-floating">+Rp 2.820.300</div>
+          <div class="balance-card-change positive">+2.25%</div>
+          <button class="balance-card-link" aria-label="Lihat Detail Floating">Lihat Detail →</button>
+        </div>
+
+        <div class="card balance-card">
+          <div class="balance-card-label"><span class="label-icon">🎁</span> Bonus</div>
+          <div class="balance-card-value">Rp 1.250.000</div>
+          <button class="balance-card-link" aria-label="Lihat Detail Bonus">Lihat Detail →</button>
+        </div>
+
+      </div>
+
+      <!-- Chart + Market Watch Row -->
+      <div class="chart-market-row">
+
+        <!-- Candlestick Chart Card -->
+        <div class="card chart-card" role="region" aria-label="XAUUSD Chart">
+          <div class="chart-header">
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.06em;">Grafik XAUUSD ★</div>
+              <div class="chart-symbol">XAUUSD</div>
+              <div class="chart-desc">Gold Spot / U.S. Dollar</div>
+              <div class="chart-price-row">
+                <div class="chart-price" id="chart-price">2,384.45</div>
+                <div class="chart-change positive" id="chart-change">+15.34 (0.65%) ▲</div>
+              </div>
+            </div>
+            <div class="chart-controls">
+              <div class="chart-tf-group" role="group" aria-label="Timeframe selector">
+                <button class="tf-btn" data-tf="1m">1m</button>
+                <button class="tf-btn" data-tf="5m">5m</button>
+                <button class="tf-btn" data-tf="15m" aria-pressed="true">15m</button>
+                <button class="tf-btn active" data-tf="1h">1H</button>
+                <button class="tf-btn" data-tf="4h">4H</button>
+                <button class="tf-btn" data-tf="1d">D1</button>
+                <button class="tf-btn" data-tf="1w">W1</button>
+              </div>
+              <button class="chart-type-btn" data-type="candle" title="Candlestick">🕯</button>
+              <button class="chart-type-btn" data-type="line" title="Line">📈</button>
+            </div>
+          </div>
+          <div id="main-chart-container"></div>
+        </div>
+
+        <!-- Market Watch Card -->
+        <div class="card market-card" role="region" aria-label="Market Watch">
+          <div class="market-header">
+            <div class="section-header" style="margin-bottom:0">
+              <div class="section-title"><span class="dot"></span>Market Watch</div>
+              <button class="view-all" aria-label="Lihat semua instrumen">Lihat Semua »</button>
+            </div>
+            <div class="market-tabs-wrap">
+              <div class="tabs" role="tablist" aria-label="Market category">
+                <button class="tab-btn mw-tab active" data-cat="forex" role="tab" aria-selected="true">Forex</button>
+                <button class="tab-btn mw-tab" data-cat="gold" role="tab" aria-selected="false">Gold</button>
+                <button class="tab-btn mw-tab" data-cat="oil" role="tab" aria-selected="false">Oil</button>
+                <button class="tab-btn mw-tab" data-cat="indices" role="tab" aria-selected="false">Indices</button>
+                <button class="tab-btn mw-tab" data-cat="crypto" role="tab" aria-selected="false">Crypto</button>
+              </div>
+            </div>
+          </div>
+          <div class="market-table-wrap">
+            <table class="market-table" aria-label="Instrument prices">
+              <thead>
+                <tr>
+                  <th style="text-align:left">Instrumen</th>
+                  <th>Bid</th>
+                  <th>Ask</th>
+                  <th>Change</th>
+                  <th>High</th>
+                  <th>Low</th>
+                </tr>
+              </thead>
+              <tbody id="mw-tbody"></tbody>
+            </table>
+          </div>
+          <div class="view-all-link" role="button" tabindex="0" id="view-all-instruments">Lihat Semua Instrumen »</div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Grid -->
+      <div class="bottom-grid">
+
+        <!-- Open Positions -->
+        <div class="card positions-card" role="region" aria-label="Open Positions">
+          <div style="padding:12px 16px; border-bottom:1px solid var(--border-light)">
+            <div class="section-header">
+              <div class="section-title"><span class="dot"></span> Open Position</div>
+              <button class="view-all" aria-label="Lihat semua posisi">Lihat Semua »</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" aria-label="Open positions">
+              <thead>
+                <tr>
+                  <th>Ticket</th>
+                  <th>Instrumen</th>
+                  <th>Type</th>
+                  <th>Lot</th>
+                  <th>Open Price</th>
+                  <th>Price</th>
+                  <th>P/L</th>
+                  <th>Swap</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="positions-tbody"></tbody>
+            </table>
+          </div>
+          <div class="positions-summary">
+            <div class="positions-sum-item">Total Posisi: <span class="positions-sum-value">3</span></div>
+            <div class="positions-sum-item">Total Lot: <span class="positions-sum-value">3.50</span></div>
+            <div class="positions-sum-item">Net P/L: <span class="positions-sum-value positive">+Rp 689.000</span></div>
+          </div>
+        </div>
+
+        <!-- News & Analysis -->
+        <div class="card news-card" role="region" aria-label="Berita dan Analisa">
+          <div style="padding:12px 16px; border-bottom:1px solid var(--border-light); flex-shrink:0">
+            <div class="section-header" style="margin-bottom:0">
+              <div class="section-title"><span class="dot"></span>Berita &amp; Analisa</div>
+              <button class="view-all" aria-label="Lihat semua berita">Lihat Semua »</button>
+            </div>
+          </div>
+          <div class="news-list" id="news-list"></div>
+        </div>
+
+        <!-- Economic Calendar -->
+        <div class="card calendar-card" role="region" aria-label="Kalender Ekonomi">
+          <div style="padding:12px 16px; border-bottom:1px solid var(--border-light); flex-shrink:0">
+            <div class="section-header" style="margin-bottom:0">
+              <div class="section-title"><span class="dot"></span>Kalender Ekonomi</div>
+              <button class="view-all" aria-label="Lihat kalender lengkap">Lihat Kalender »</button>
+            </div>
+          </div>
+          <div class="calendar-list" id="calendar-list"></div>
+        </div>
+
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="cta-banner" role="complementary" aria-label="DIDIMAX promotional banner">
+        <div class="cta-text">
+          <h2>Trading Lebih Mudah<br>Bersama DIDIMAX</h2>
+          <p>Platform trading terpercaya, regulasi BAPPEBTI</p>
+        </div>
+        <div class="cta-features" role="list">
+          <div class="cta-feature" role="listitem">
+            <div class="cta-feature-icon">🏛️</div>
+            <div class="cta-feature-label">Legal &<br>Terpercaya</div>
+            <div style="font-size:9px;opacity:0.5">Izin BAPPEBTI</div>
+          </div>
+          <div class="cta-feature" role="listitem">
+            <div class="cta-feature-icon">📉</div>
+            <div class="cta-feature-label">Spread<br>Kompetitif</div>
+            <div style="font-size:9px;opacity:0.5">Mulai 0.0 Pips</div>
+          </div>
+          <div class="cta-feature" role="listitem">
+            <div class="cta-feature-icon">⚡</div>
+            <div class="cta-feature-label">Withdraw<br>Cepat</div>
+            <div style="font-size:9px;opacity:0.5">Proses dalam 1 Jam</div>
+          </div>
+          <div class="cta-feature" role="listitem">
+            <div class="cta-feature-icon">🎧</div>
+            <div class="cta-feature-label">Support<br>24/5</div>
+            <div style="font-size:9px;opacity:0.5">Siap membantu Anda</div>
+          </div>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary btn-lg" id="deposit-now-btn">💳 Deposit Sekarang</button>
+          <div class="cta-more">Pelajari Lebih Lanjut →</div>
+        </div>
+      </div>
+
+    </main><!-- /page-content -->
+
+  </div><!-- /main-wrap -->
+
+</div><!-- /app-shell -->
+
+<script src="js/data.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/marketWatch.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

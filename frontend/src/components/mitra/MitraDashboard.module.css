@@ -1,0 +1,96 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 16px;
+  align-items: start;
+}
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Base Card */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.cardTitle {
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cardTitleIcon { color: var(--text-muted); }
+
+/* Level Card */
+.levelLabel { font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+.levelName { font-size: 20px; font-weight: 800; color: var(--text); display: flex; justify-content: space-between; align-items: center; }
+.badgeIcon { font-size: 28px; }
+.progressTitle { font-size: 11px; font-weight: 600; margin: 16px 0 8px; }
+.progressBar { height: 6px; background: var(--bg-input); border-radius: 999px; position: relative; display: flex; align-items: center; }
+.progressFill { height: 100%; background: var(--brand-warning); border-radius: 999px; width: 60%; }
+.progressStart, .progressEnd { position: absolute; font-size: 16px; }
+.progressStart { left: -8px; }
+.progressEnd { right: -8px; }
+.progressText { text-align: right; font-size: 10px; color: var(--text-muted); margin-top: 8px; margin-bottom: 16px; }
+
+/* Payout Card */
+.payoutRow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.payoutCol { flex: 1; }
+.payoutLabel { font-size: 11px; color: var(--text-muted); margin-bottom: 4px; display: flex; align-items: center; gap: 4px; }
+.payoutVal { font-size: 16px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+.miniProgress { height: 4px; width: 60px; background: var(--bg-input); border-radius: 4px; }
+.miniFill { height: 100%; background: var(--brand-warning); width: 15%; border-radius: 4px; }
+
+/* Performance */
+.perfGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.perfBox { padding: 12px; border: 1px solid var(--border-light); border-radius: 8px; }
+.perfBoxLabel { font-size: 11px; color: var(--text-muted); margin-bottom: 6px; }
+.perfBoxVal { font-size: 16px; font-weight: 700; }
+
+/* Manager */
+.mgrName { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+.mgrRole { font-size: 11px; color: var(--text-muted); margin-bottom: 12px; }
+.mgrContact { font-size: 11px; color: var(--text2); line-height: 1.6; margin-bottom: 12px; }
+
+/* Referral */
+.refTabs { display: flex; gap: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--border-light); }
+.refTab { padding: 8px 0; font-size: 12px; font-weight: 600; cursor: pointer; color: var(--text-muted); border-bottom: 2px solid transparent; }
+.refTabActive { color: var(--color-negative); border-bottom-color: var(--color-negative); }
+.refLinkBox { background: var(--bg-input); border: 1px solid var(--border-light); border-radius: 6px; display: flex; align-items: center; padding: 4px; margin-top: 20px; margin-bottom: 16px; }
+.refLinkInput { flex: 1; background: none; border: none; font-size: 11px; color: var(--text); padding: 0 10px; outline: none; }
+.refActions { display: flex; gap: 4px; }
+.refBtn { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 4px; cursor: pointer; color: var(--text-muted); font-size: 12px; }
+
+/* Canvas Wraps */
+.canvasWrap { width: 100%; height: 220px; position: relative; }
+
+/* Promos */
+.promoScroll { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 8px; }
+.promoScroll::-webkit-scrollbar { display: none; }
+.promoImg { width: 280px; height: 140px; border-radius: 12px; object-fit: cover; border: 1px solid var(--border-light); flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+  .perfGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 500px) {
+  .perfGrid { grid-template-columns: 1fr; }
+}

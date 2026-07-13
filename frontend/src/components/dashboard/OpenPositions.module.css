@@ -1,0 +1,11 @@
+.card { overflow:hidden; display:flex; flex-direction:column; }
+.head { display:flex; align-items:center; justify-content:space-between; padding:10px 14px; border-bottom:1px solid var(--border-light); flex-shrink:0; }
+.title { display:flex; align-items:center; gap:6px; font-size:12px; font-weight:700; }
+.dot   { width:6px;height:6px;border-radius:50%;background:var(--brand-primary); }
+.viewAll { font-size:10px;color:var(--brand-primary);font-weight:600;border:none;background:none;cursor:pointer; }
+.buy   { color:var(--color-positive);font-weight:700; }
+.sell  { color:var(--color-negative);font-weight:700; }
+.pos   { color:var(--color-positive) !important; }
+.neg   { color:var(--color-negative) !important; }
+.summary { display:flex;gap:20px;padding:8px 14px;background:var(--bg-table-hdr);font-size:10px;color:var(--text3);border-top:1px solid var(--border-light); }
+.summary strong { color:var(--text); }

@@ -1,0 +1,605 @@
+
+╔══════════════════════════════════════════════╗
+║   DIDIMAX Full-Stack Launcher                ║
+╚══════════════════════════════════════════════╝
+
+🚀  Starting Backend (port 3001)...
+    PID: 16654
+🌱  Seeding demo data…
+✅  Seed complete. Demo: demo@didimax.com / demo123
+✅  Database ready: /Users/mac/Documents/DIDIMAX New Website/backend/db/didimax.sqlite
+📡  Price feed init: 15 instruments
+
+╔══════════════════════════════════════════════╗
+║   DIDIMAX API Server                         ║
+║   REST  → http://localhost:3001/api          ║
+║   WS    → ws://localhost:3001/ws             ║
+╚══════════════════════════════════════════════╝
+
+📡  Price feed started
+✅  Demo: demo@didimax.com / demo123
+🎨  Starting Frontend (port 3000)...
+    PID: 16659
+
+✅  Both servers starting!
+
+   🌐 Frontend  →  http://localhost:3000
+   🔧 Backend   →  http://localhost:3001/api/health
+   📡 WebSocket →  ws://localhost:3001/ws
+
+   📧 Demo: demo@didimax.com
+   🔑 Pass:  demo123
+
+Press CTRL+C to stop all servers.
+
+
+> frontend@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 2s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.9s (490 modules)
+ GET / 200 in 3192ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1665ms (499 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 4s (697 modules)
+🔌  WS connected [::1] total=1
+ GET /dashboard 200 in 232ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ○ Compiling /transaksi ...
+ ✓ Compiled /transaksi in 795ms (599 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /_not-found in 170ms (602 modules)
+ GET /withdraw 404 in 71ms
+🔌  WS disconnected. total=0
+ GET /transaksi 200 in 85ms
+ ✓ Compiled /trading in 293ms (608 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 344ms (608 modules)
+ GET /trading 200 in 196ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /market in 406ms (611 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /_not-found in 166ms (614 modules)
+ GET /withdraw 404 in 62ms
+🔌  WS disconnected. total=0
+ GET /transaksi 200 in 56ms
+ GET /transfer 404 in 43ms
+ GET /transaksi 200 in 55ms
+ ✓ Compiled /analisa in 272ms (620 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 1247ms (620 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+ GET /dashboard 200 in 157ms
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+🔌  WS disconnected. total=3
+ GET /withdraw 404 in 24ms
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ ✓ Compiled in 337ms (620 modules)
+ ✓ Compiled /withdraw in 256ms (626 modules)
+ GET /transfer 404 in 59ms
+ ○ Compiling /transfer ...
+ ✓ Compiled /transfer in 653ms (625 modules)
+ ✓ Compiled in 213ms (625 modules)
+ ✓ Compiled in 298ms (625 modules)
+ ✓ Compiled /bonus in 192ms (627 modules)
+ ✓ Compiled in 349ms (627 modules)
+ ✓ Compiled in 283ms (627 modules)
+ ✓ Compiled in 213ms (627 modules)
+ ✓ Compiled /edukasi in 242ms (611 modules)
+ ✓ Compiled /kalender in 237ms (613 modules)
+ ✓ Compiled /ticket in 242ms (615 modules)
+ ✓ Compiled /profil in 205ms (613 modules)
+ ○ Compiling /transaksi ...
+ ✓ Compiled /transaksi in 707ms (300 modules)
+ ⨯ ./src/app/(dashboard)/dashboard/page.js:7:1
+Module not found: Can't resolve '@/components/mitra/MitraDashboard'
+[0m [90m  5 |[39m [36mimport[39m [33mBalanceCards[39m      [36mfrom[39m [32m'@/components/dashboard/BalanceCards'[39m[33m;[39m[0m
+[0m [90m  6 |[39m [36mimport[39m [33mTraderDashboard[39m   [36mfrom[39m [32m'@/components/dashboard/TraderDashboard'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m [33mMitraDashboard[39m    [36mfrom[39m [32m'@/components/mitra/MitraDashboard'[39m[33m;[39m[0m
+[0m [90m    |[39m [31m[1m^[22m[39m[0m
+[0m [90m  8 |[39m [36mimport[39m styles            [36mfrom[39m [32m'./dashboard.module.css'[39m[33m;[39m[0m
+[0m [90m  9 |[39m[0m
+[0m [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboardPage[39m() {[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ✓ Compiled in 465ms (314 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1251ms (317 modules)
+ GET /dashboard 200 in 1699ms
+ ✓ Compiled /login in 314ms (322 modules)
+🔌  WS connected [::1] total=1
+ GET /dashboard 200 in 202ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /trading in 294ms (320 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS disconnected. total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+🔌  WS connected [::1] total=5
+🔌  WS connected [::1] total=6
+🔌  WS connected [::1] total=7
+ ✓ Compiled in 666ms (624 modules)
+🔌  WS disconnected. total=6
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+🔌  WS disconnected. total=5
+🔌  WS disconnected. total=4
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ GET /transaksi 200 in 552ms
+ GET /dashboard 200 in 570ms
+ ✓ Compiled in 972ms (624 modules)
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 737ms (352 modules)
+ GET /favicon.ico 200 in 926ms
+ GET /trading 200 in 174ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 972ms (654 modules)
+ GET /trading 200 in 956ms
+ GET /transaksi 200 in 1134ms
+🔌  WS connected [::1] total=1
+ GET /trading 200 in 44ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /market in 297ms (354 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS disconnected. total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+🔌  WS connected [::1] total=5
+🔌  WS connected [::1] total=6
+🔌  WS connected [::1] total=7
+ ✓ Compiled in 651ms (626 modules)
+ GET /dashboard 200 in 435ms
+🔌  WS disconnected. total=6
+🔌  WS disconnected. total=5
+🔌  WS disconnected. total=4
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 935ms (622 modules)
+ GET /dashboard 200 in 211ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled in 1023ms (622 modules)
+ ✓ Compiled /market in 296ms (322 modules)
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled /bonus in 470ms (324 modules)
+🔌  WS connected [::1] total=3
+ ✓ Compiled /withdraw in 491ms (328 modules)
+🔌  WS connected [::1] total=4
+ GET /dashboard 200 in 189ms
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ GET /dashboard 200 in 46ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 810ms (622 modules)
+ ✓ Compiled in 839ms (622 modules)
+ GET /dashboard 200 in 230ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ GET /dashboard 200 in 27ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 582ms (622 modules)
+ GET /dashboard 200 in 91ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ GET /login 200 in 48ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ GET /dashboard 200 in 24ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 863ms (622 modules)
+ ✓ Compiled in 852ms (622 modules)
+🔌  WS disconnected. total=0
+ ✓ Compiled /withdraw in 410ms (322 modules)
+ ✓ Compiled /transfer in 341ms (324 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 775ms (631 modules)
+ GET /local-deposit 404 in 136ms
+ GET /transfer 200 in 69ms
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 1019ms (619 modules)
+ ✓ Compiled in 1228ms (619 modules)
+ ✓ Compiled /accounts in 392ms (621 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /market in 223ms (306 modules)
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled in 1049ms (604 modules)
+ ✓ Compiled in 821ms (614 modules)
+ GET /accounts 200 in 214ms
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ ✓ Compiled /_not-found in 321ms (607 modules)
+ GET /accounts/view 404 in 93ms
+ GET /accounts 200 in 51ms
+ ✓ Compiled in 1234ms (607 modules)
+ ✓ Compiled in 1140ms (607 modules)
+ ✓ Compiled in 469ms (607 modules)
+ ✓ Compiled in 551ms (607 modules)
+ ✓ Compiled in 474ms (607 modules)
+ ✓ Compiled in 382ms (607 modules)
+ GET /accounts 200 in 329ms
+ ○ Compiling /accounts/view ...
+ ✓ Compiled /accounts/live in 1497ms (608 modules)
+ ✓ Compiled /accounts/demo in 238ms (610 modules)
+ ✓ Compiled /accounts/volume in 404ms (612 modules)
+ ✓ Compiled /accounts/symbols in 284ms (614 modules)
+ ✓ Compiled /accounts/reports in 273ms (616 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 657ms (315 modules)
+ ✓ Compiled in 1120ms (636 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled /trading in 294ms (322 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS disconnected. total=2
+🔌  WS connected [::1] total=3
+ ✓ Compiled in 849ms (641 modules)
+ ⚠ Fast Refresh had to perform a full reload when te/frontend/src/app/(dashboard)/accounts/live/page.js","ids":[]} changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /accounts/live 200 in 572ms
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ GET /accounts/live 200 in 58ms
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ○ Compiling /accounts/demo ...
+ ✓ Compiled /accounts/demo in 612ms (321 modules)
+ ✓ Compiled in 586ms (647 modules)
+ ⚠ Fast Refresh had to perform a full reload when te/frontend/src/app/(dashboard)/accounts/demo/page.js","ids":[]} changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /accounts/demo 200 in 392ms
+🔌  WS disconnected. total=0
+ ○ Compiling /market ...
+ ✓ Compiled /market in 610ms (325 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled /trading in 314ms (329 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled in 1594ms (635 modules)
+ GET /trading 200 in 374ms
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ○ Compiling /transfer ...
+ ✓ Compiled /transfer in 588ms (654 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+ ✓ Compiled /accounts/view in 221ms (329 modules)
+🔌  WS connected [::1] total=4
+🔌  WS disconnected. total=3
+🔌  WS connected [::1] total=4
+ ✓ Compiled /accounts/live in 339ms (334 modules)
+🔌  WS connected [::1] total=5
+ ○ Compiling /accounts/volume ...
+ ✓ Compiled /accounts/volume in 792ms (673 modules)
+ ✓ Compiled /accounts/symbols in 349ms (682 modules)
+🔌  WS connected [::1] total=6
+🔌  WS disconnected. total=5
+🔌  WS connected [::1] total=6
+🔌  WS disconnected. total=5
+🔌  WS connected [::1] total=6
+🔌  WS connected [::1] total=7
+🔌  WS disconnected. total=6
+🔌  WS connected [::1] total=7
+🔌  WS connected [::1] total=8
+ ✓ Compiled /withdraw in 392ms (343 modules)
+ ✓ Compiled /ticket in 191ms (346 modules)
+ ✓ Compiled /profil in 195ms (348 modules)
+ ✓ Compiled /bonus in 200ms (350 modules)
+ ✓ Compiled /analisa in 314ms (354 modules)
+ ✓ Compiled /edukasi in 213ms (356 modules)
+🔌  WS connected [::1] total=9
+ ✓ Compiled in 1132ms (679 modules)
+ ✓ Compiled in 1093ms (689 modules)
+ ✓ Compiled /login in 418ms (322 modules)
+ GET /login 200 in 686ms
+🔌  WS disconnected. total=8
+🔌  WS disconnected. total=7
+🔌  WS disconnected. total=6
+🔌  WS disconnected. total=5
+🔌  WS disconnected. total=4
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ ✓ Compiled in 785ms (646 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled /transfer in 286ms (323 modules)
+🔌  WS disconnected. total=0
+ ✓ Compiled /accounts/live in 153ms (328 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled /accounts/view in 124ms (333 modules)
+🔌  WS connected [::1] total=2
+ ✓ Compiled /trading in 174ms (334 modules)
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled /market in 127ms (338 modules)
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+ ✓ Compiled /withdraw in 228ms (342 modules)
+🔌  WS disconnected. total=3
+🔌  WS connected [::1] total=4
+🔌  WS connected [::1] total=5
+🔌  WS disconnected. total=4
+🔌  WS connected [::1] total=5
+🔌  WS disconnected. total=4
+🔌  WS connected [::1] total=5
+🔌  WS connected [::1] total=6
+🔌  WS disconnected. total=5
+ ✓ Compiled /accounts/volume in 203ms (343 modules)
+🔌  WS connected [::1] total=6
+ ✓ Compiled /accounts/demo in 144ms (348 modules)
+🔌  WS connected [::1] total=7
+ ✓ Compiled /accounts/symbols in 157ms (353 modules)
+ ✓ Compiled in 677ms (636 modules)
+ ✓ Compiled in 648ms (636 modules)
+ ✓ Compiled /login in 297ms (313 modules)
+ GET /login 200 in 481ms
+🔌  WS disconnected. total=6
+🔌  WS disconnected. total=5
+🔌  WS disconnected. total=4
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ ✓ Compiled in 491ms (632 modules)
+ ✓ Compiled in 355ms (632 modules)
+ GET /login 200 in 225ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 537ms (324 modules)
+🔌  WS connected [::1] total=1
+ GET /login 200 in 61ms
+🔌  WS disconnected. total=0
+ ✓ Compiled in 530ms (648 modules)
+ GET /login 200 in 246ms
+ ✓ Compiled in 773ms (648 modules)
+ ✓ Compiled in 3.3s (648 modules)
+ GET /login 200 in 173ms
+ GET /login 200 in 143ms
+ ✓ Compiled in 2.3s (648 modules)
+ GET /login 200 in 250ms
+🔌  WS connected [::1] total=1
+ ○ Compiling /transfer ...
+ ✓ Compiled /transfer in 929ms (325 modules)
+🔌  WS disconnected. total=0
+ ✓ Compiled /trading in 410ms (329 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled /market in 201ms (333 modules)
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+ ✓ Compiled /accounts/view in 248ms (338 modules)
+🔌  WS disconnected. total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+ ✓ Compiled /profil in 255ms (336 modules)
+🔌  WS disconnected. total=3
+🔌  WS connected [::1] total=4
+ ✓ Compiled in 1888ms (647 modules)
+ ✓ Compiled in 471ms (657 modules)
+ GET /profil 200 in 199ms
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+ GET /login 200 in 358ms
+🔌  WS connected [::1] total=1
+ ✓ Compiled /transaksi in 266ms (323 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /_not-found in 484ms (654 modules)
+ GET /local-deposit 404 in 117ms
+🔌  WS disconnected. total=0
+ GET /transfer 200 in 71ms
+ ✓ Compiled /edukasi in 204ms (326 modules)
+ ✓ Compiled /analisa in 368ms (330 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 813ms (660 modules)
+ ✓ Compiled in 375ms (670 modules)
+ ✓ Compiled /trading in 315ms (334 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled /accounts/view in 281ms (339 modules)
+🔌  WS connected [::1] total=3
+🔌  WS disconnected. total=2
+ ✓ Compiled /accounts/live in 236ms (344 modules)
+🔌  WS connected [::1] total=3
+ ✓ Compiled /accounts/demo in 171ms (349 modules)
+ ✓ Compiled /accounts/volume in 160ms (354 modules)
+🔌  WS connected [::1] total=4
+ GET /dashboard 200 in 154ms
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 1471ms (664 modules)
+ GET /profil 200 in 167ms
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled in 1386ms (654 modules)
+ ✓ Compiled in 498ms (664 modules)
+ ✓ Compiled in 815ms (654 modules)
+ ✓ Compiled in 755ms (664 modules)
+ ✓ Compiled in 1010ms (654 modules)
+ GET /profil 200 in 204ms
+🔌  WS disconnected. total=0
+ ✓ Compiled in 614ms (654 modules)
+ ✓ Compiled in 751ms (654 modules)
+ ✓ Compiled in 359ms (664 modules)
+🔌  WS connected [::1] total=1
+ ✓ Compiled /_not-found in 457ms (657 modules)
+ GET /local-deposit 404 in 126ms
+🔌  WS disconnected. total=0
+ GET /dashboard 200 in 79ms
+🔌  WS connected [::1] total=1
+ ✓ Compiled /trading in 364ms (327 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /market in 134ms (331 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+ ✓ Compiled /ticket in 149ms (329 modules)
+🔌  WS disconnected. total=2
+🔌  WS connected [::1] total=3
+ ✓ Compiled /transfer in 120ms (334 modules)
+ ✓ Compiled /withdraw in 118ms (338 modules)
+ ✓ Compiled /transaksi in 192ms (342 modules)
+ ✓ Compiled /bonus in 117ms (344 modules)
+🔌  WS connected [::1] total=4
+🔌  WS disconnected. total=3
+🔌  WS connected [::1] total=4
+ ✓ Compiled /accounts/view in 269ms (337 modules)
+🔌  WS connected [::1] total=5
+🔌  WS disconnected. total=4
+🔌  WS connected [::1] total=5
+🔌  WS connected [::1] total=6
+ ✓ Compiled in 1151ms (654 modules)
+ GET /dashboard 200 in 221ms
+🔌  WS disconnected. total=5
+🔌  WS disconnected. total=4
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /ticket in 126ms (325 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+🔌  WS disconnected. total=3
+🔌  WS connected [::1] total=4
+🔌  WS connected [::1] total=5
+ ✓ Compiled in 678ms (652 modules)
+ ✓ Compiled in 468ms (662 modules)
+ GET /dashboard 200 in 127ms
+🔌  WS disconnected. total=4
+🔌  WS disconnected. total=3
+🔌  WS disconnected. total=2
+🔌  WS disconnected. total=1
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+ ✓ Compiled /trading in 416ms (324 modules)
+🔌  WS disconnected. total=0
+🔌  WS connected [::1] total=1
+🔌  WS connected [::1] total=2
+ ✓ Compiled /market in 176ms (328 modules)
+🔌  WS disconnected. total=1
+🔌  WS connected [::1] total=2
+🔌  WS connected [::1] total=3
+🔌  WS disconnected. total=2
+🔌  WS connected [::1] total=3
+🔌  WS connected [::1] total=4
+ ✓ Compiled /withdraw in 182ms (322 modules)
+🔌  WS disconnected. total=3
+ ✓ Compiled /transfer in 155ms (327 modules)
+🔌  WS connected [::1] total=4
+ ✓ Compiled /transaksi in 216ms (331 modules)
